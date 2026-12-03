@@ -1,6 +1,6 @@
 /* =========================================================
    PROPRIEDADES — renderizador genérico
-   Responsável: Integrante 1
+   Responsável: José Humberto
    Cada módulo registra suas propriedades com
    PROPS.register('id-do-modulo', { sub, slider, cats }).
    Aqui ficam: as funções de verificação numérica (check) e a

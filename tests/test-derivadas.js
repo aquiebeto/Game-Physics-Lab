@@ -1,5 +1,5 @@
 /* Testes — Derivadas
-   Responsável: Integrante 3 */
+   Responsável: Herik Ricardo */
 Testes.add('Derivadas', ({ ok, close, numDeriv, f4 }) => {
   /* ---- Aula 3: Derivadas ---- */
   const dcases = [

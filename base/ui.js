@@ -1,6 +1,6 @@
 /* =========================================================
    COMPONENTES DE INTERFACE COMPARTILHADOS
-   Responsável: Integrante 1
+   Responsável: José Humberto
    - keypad(): teclado matemático virtual
    - enhance(): pré-visualização ao digitar ("Entendi: ...")
    - quiz(): perguntas de múltipla escolha com explicação

@@ -1,6 +1,6 @@
 /* =========================================================
    GRÁFICOS (Canvas 2D) — Game Physics Lab
-   Responsável: Integrante 1
+   Responsável: José Humberto
    new Plot(canvas).draw({ xmin, xmax, series:[{ f, color, label }], ... })
    Suporta: várias curvas, pontos discretos, área sombreada,
    retângulos (somas de Riemann), linhas guia, marcador animado,

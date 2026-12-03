@@ -1,5 +1,5 @@
 /* =========================================================
-   EXECUTOR DE TESTES — Responsável: Integrante 1
+   EXECUTOR DE TESTES — Responsável: José Humberto
    Cada arquivo tests/test-*.js chama Testes.add(nome, fn).
    No navegador: aba Testes. No terminal: node tests/run-node.js
    ========================================================= */

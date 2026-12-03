@@ -1,6 +1,6 @@
 /* =========================================================
    MOTOR — DERIVAÇÃO SIMBÓLICA (Aula 3)
-   Responsável: Integrante 3
+   Responsável: Herik Ricardo
    Percorre a árvore da expressão aplicando, em cada nó, a regra
    de derivação correspondente (constante, potência, soma/subtração,
    produto, quociente, cadeia...) e registra cada regra usada.

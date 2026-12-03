@@ -1,6 +1,6 @@
 /* =========================================================
    MÓDULO AULA 2 — LIMITES
-   Responsável: Integrante 2
+   Responsável: Maria Clara
    - Velocidade terminal do personagem (lim t→∞) com animação
    - Calculadora de limites: laterais, infinitos, continuidade
    - Cartão "Aprenda": aproximação pela esquerda/direita + quiz

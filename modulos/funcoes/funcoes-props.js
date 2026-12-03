@@ -1,6 +1,6 @@
 /* =========================================================
    PROPRIEDADES — FUNÇÕES
-   Responsável: Integrante 1
+   Responsável: José Humberto
    Cada item: t = título, f = fórmula (HTML), d = quando usar,
    c = verificação numérica feita pelo app (ver base/props.js).
    ========================================================= */

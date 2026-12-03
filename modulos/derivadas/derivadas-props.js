@@ -1,6 +1,6 @@
 /* =========================================================
    PROPRIEDADES — DERIVADAS
-   Responsável: Integrante 3
+   Responsável: Herik Ricardo
    Cada item: t = título, f = fórmula (HTML), d = quando usar,
    c = verificação numérica feita pelo app (ver base/props.js).
    ========================================================= */

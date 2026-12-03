@@ -1,6 +1,6 @@
 /* =========================================================
    NÚCLEO DO SITE — registro de módulos, navegação e testes
-   Responsável: Integrante 1
+   Responsável: José Humberto
 
    Cada módulo (Funções, Limites, Derivadas, Integrais,
    Acessibilidade) chama GPL.register({...}) no seu próprio

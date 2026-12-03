@@ -1,4 +1,4 @@
-/* Estilos do módulo Funções (máquina de função) — Responsável: Integrante 1 */
+/* Estilos do módulo Funções (máquina de função) — Responsável: José Humberto */
 .machine-ctl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .machine { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 14px 0 6px; flex-wrap: wrap; }
 .m-io { background: #0d0f22; border: 1px solid var(--line); border-radius: 12px; padding: 8px 14px; text-align: center; min-width: 74px; }

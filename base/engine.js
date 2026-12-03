@@ -1,6 +1,6 @@
 /* =========================================================
    NÚCLEO DO MOTOR MATEMÁTICO — Game Physics Lab (CDI AP2)
-   Responsável: Integrante 1
+   Responsável: José Humberto
    Lê o texto digitado (tokenização + parser), monta a árvore
    da expressão, avalia, simplifica e formata.
    Os módulos de Limites, Derivadas e Integrais acrescentam

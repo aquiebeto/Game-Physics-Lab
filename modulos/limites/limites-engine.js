@@ -1,6 +1,6 @@
 /* =========================================================
    MOTOR — LIMITES (Aula 2)
-   Responsável: Integrante 2
+   Responsável: Maria Clara
    - Limites laterais: aproxima x do ponto com h = 10⁻¹ … 10⁻⁸
    - Limites no infinito: x = 10 … 10⁸
    - Classifica: finito, infinito, oscilação, salto, indefinido

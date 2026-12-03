@@ -1,5 +1,5 @@
 /* Testes — Funções e validação das entradas
-   Responsável: Integrante 1 */
+   Responsável: José Humberto */
 Testes.add('Funções', ({ ok, close, numDeriv, f4 }) => {
   /* ---- Aula 1: Funções ---- */
   const pr = CDI.physics.projectile(20, 45, 0, 9.8);

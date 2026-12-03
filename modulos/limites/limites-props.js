@@ -1,6 +1,6 @@
 /* =========================================================
    PROPRIEDADES — LIMITES
-   Responsável: Integrante 2
+   Responsável: Maria Clara
    Cada item: t = título, f = fórmula (HTML), d = quando usar,
    c = verificação numérica feita pelo app (ver base/props.js).
    ========================================================= */

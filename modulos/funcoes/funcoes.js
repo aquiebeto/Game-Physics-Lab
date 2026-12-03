@@ -1,6 +1,6 @@
 /* =========================================================
    MÓDULO AULA 1 — FUNÇÕES
-   Responsável: Integrante 1
+   Responsável: José Humberto
    - 8 funções do jogo (constante, linear, afim, quadrática,
      exponencial, logarítmica, modular, trigonométrica) com
      domínio, imagem, entradas/saídas, gráfico, tabela e simulação

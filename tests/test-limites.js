@@ -1,5 +1,5 @@
 /* Testes — Limites
-   Responsável: Integrante 2 */
+   Responsável: Maria Clara */
 Testes.add('Limites', ({ ok, close, numDeriv, f4 }) => {
   /* ---- Aula 2: Limites ---- */
   const lim = (e, a) => { const p = CDI.parse(e); return CDI.limit(CDI.compile(p.tree), a); };

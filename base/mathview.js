@@ -1,6 +1,6 @@
 /* =========================================================
    MATHVIEW — escrita matemática e leitura por extenso
-   Responsável: Integrante 1
+   Responsável: José Humberto
    - html(): mostra a árvore da expressão como no caderno (x², frações)
    - speak(): lê a expressão em português ("xis ao quadrado")
    - steps(): resolve na ordem das operações, passo a passo

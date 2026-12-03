@@ -1,6 +1,6 @@
 /* =========================================================
    MÓDULO AULA 3 — DERIVADAS
-   Responsável: Integrante 3
+   Responsável: Herik Ricardo
    - Calculadora de derivadas com regras destacadas, passo a passo,
      verificação numérica e reta tangente
    - Projétil: posição → velocidade → aceleração (pico em y' = 0)
